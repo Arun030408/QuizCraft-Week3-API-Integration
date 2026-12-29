@@ -1,0 +1,74 @@
+{
+    "India GK": [
+        {
+            "text": "Which is the largest state in India by area?",
+            "answer": "Rajasthan"
+        },
+        {
+            "text": "What was India's first artificial satellite?",
+            "answer": "Aryabhata"
+        },
+        {
+            "text": "In which year did India gain independence?",
+            "answer": "1947",
+            "choices": [
+                "A) 1945",
+                "B) 1947",
+                "C) 1950",
+                "D) 1952"
+            ]
+        },
+        {
+            "text": "Which is the largest freshwater lake in India?",
+            "answer": "Wular Lake",
+            "choices": [
+                "A) Chilika Lake",
+                "B) Dal Lake",
+                "C) Wular Lake",
+                "D) Pulicat Lake"
+            ]
+        }
+    ],
+    "Python Basics": [
+        {
+            "text": "Which keyword is used to define a function in Python?",
+            "answer": "def"
+        },
+        {
+            "text": "Which data type stores True or False?",
+            "answer": "bool"
+        },
+        {
+            "text": "Which function displays output in Python?",
+            "answer": "print",
+            "choices": [
+                "A) input()",
+                "B) print()",
+                "C) type()",
+                "D) len()"
+            ]
+        },
+        {
+            "text": "Which symbol is used for comments in Python?",
+            "answer": "#",
+            "choices": [
+                "A) //",
+                "B) /*",
+                "C) #",
+                "D) @"
+            ]
+        }
+    ],
+    "Science Online": [
+        {
+            "text": "In the Lord of the Rings: The Two Towers, where are the party of orcs taking the hobbits?",
+            "answer": "Isengard",
+            "choices": [
+                "A) Isengard",
+                "B) Moria",
+                "C) Rivendell",
+                "D) Mordor"
+            ]
+        }
+    ]
+}
