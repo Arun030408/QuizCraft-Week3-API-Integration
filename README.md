@@ -232,7 +232,7 @@ Electronics and Communication Engineering Undergraduate
 
 GitHub: https://github.com/Arun030408
 
-LinkedIn: https://www.linkedin.com/in/mr-s-arun-kumar-0296aa397/
+LinkedIn:**LinkedIn:** [ARUNKUMAR S.](https://www.linkedin.com/in/mr-s-arun-kumar-0296aa397/)
 
 ---
 
